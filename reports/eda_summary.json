@@ -69,7 +69,7 @@
       "string"
     ],
     [
-      "unix_time",
+      "unix_time_goc",
       "bigint"
     ],
     [
@@ -83,6 +83,10 @@
     [
       "is_fraud",
       "int"
+    ],
+    [
+      "unix_time",
+      "bigint"
     ]
   ],
   "splits": {
