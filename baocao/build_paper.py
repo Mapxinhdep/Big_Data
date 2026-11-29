@@ -301,7 +301,8 @@ class PaperBuilder:
                 continue
             b, it, mono, sup, sub = bold, italic, False, False, False
             if part.startswith("**") and part.endswith("**"):
-                part, b = part[2:-2], True
+                self._runs(p, part[2:-2], size_pt=size_pt, bold=True, italic=italic)
+                continue
             elif part.startswith("`") and part.endswith("`"):
                 part, mono = part[1:-1], True
             elif part.startswith("*") and part.endswith("*"):
