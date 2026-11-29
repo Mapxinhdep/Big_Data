@@ -1,0 +1,7 @@
+# Image chi can requirements.txt va constraints.txt (xem Dockerfile). Ma nguon, model va du lieu duoc gan vao
+# /workspace luc chay (docker-compose.yml), khong chep vao image. Vi vay loai het phan con lai, de lenh build
+# khong phai gui ca thu muc du an (data/ khoang 500 MB sau khi tai du lieu) cho Docker.
+# Neu sau nay Dockerfile COPY them file nao, them mot dong "!ten_file" ben duoi.
+*
+!requirements.txt
+!constraints.txt

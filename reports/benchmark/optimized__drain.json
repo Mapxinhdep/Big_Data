@@ -1,0 +1,10 @@
+{
+  "tag": "optimized",
+  "label": "drain",
+  "rows": 555719,
+  "batches": 6,
+  "seconds": 29.0,
+  "capacity_per_s": 19157,
+  "capacity_per_s_steady": 27328,
+  "batch_ms_mean": 3335.2
+}

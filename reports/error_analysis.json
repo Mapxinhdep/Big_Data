@@ -1,0 +1,315 @@
+{
+  "threshold": 0.7135388851165771,
+  "test_rows": 555719,
+  "fraud": 2145,
+  "tp": 1969,
+  "fp": 89,
+  "fn": 176,
+  "fraud_amount_total": 1133324.68,
+  "fraud_amount_caught": 1089110.9,
+  "fraud_amount_missed": 44213.78,
+  "legit_amount_alerted": 51127.12,
+  "fraud_amount_caught_pct": 96.1,
+  "recall_count_pct": 91.79,
+  "by_amount": {
+    "< 10": {
+      "giao_dich": 144141.0,
+      "gian_lan": 147.0,
+      "bat_duoc": 122.0,
+      "bo_sot": 25.0,
+      "canh_bao_sai": 8.0,
+      "recall": 0.8299
+    },
+    "10–50": {
+      "giao_dich": 144742.0,
+      "gian_lan": 315.0,
+      "bat_duoc": 255.0,
+      "bo_sot": 60.0,
+      "canh_bao_sai": 22.0,
+      "recall": 0.8095
+    },
+    "50–100": {
+      "giao_dich": 166835.0,
+      "gian_lan": 18.0,
+      "bat_duoc": 12.0,
+      "bo_sot": 6.0,
+      "canh_bao_sai": 0.0,
+      "recall": 0.6667
+    },
+    "100–250": {
+      "giao_dich": 84537.0,
+      "gian_lan": 83.0,
+      "bat_duoc": 50.0,
+      "bo_sot": 33.0,
+      "canh_bao_sai": 3.0,
+      "recall": 0.6024
+    },
+    "250–500": {
+      "giao_dich": 9386.0,
+      "gian_lan": 546.0,
+      "bat_duoc": 534.0,
+      "bo_sot": 12.0,
+      "canh_bao_sai": 11.0,
+      "recall": 0.978
+    },
+    "500–1.000": {
+      "giao_dich": 4495.0,
+      "gian_lan": 760.0,
+      "bat_duoc": 727.0,
+      "bo_sot": 33.0,
+      "canh_bao_sai": 31.0,
+      "recall": 0.9566
+    },
+    "≥ 1.000": {
+      "giao_dich": 1583.0,
+      "gian_lan": 276.0,
+      "bat_duoc": 269.0,
+      "bo_sot": 7.0,
+      "canh_bao_sai": 14.0,
+      "recall": 0.9746
+    }
+  },
+  "by_category": {
+    "travel": {
+      "giao_dich": 17449.0,
+      "gian_lan": 40.0,
+      "bat_duoc": 21.0,
+      "bo_sot": 19.0,
+      "canh_bao_sai": 2.0,
+      "recall": 0.525
+    },
+    "food_dining": {
+      "giao_dich": 39268.0,
+      "gian_lan": 54.0,
+      "bat_duoc": 29.0,
+      "bo_sot": 25.0,
+      "canh_bao_sai": 1.0,
+      "recall": 0.537
+    },
+    "personal_care": {
+      "giao_dich": 39327.0,
+      "gian_lan": 70.0,
+      "bat_duoc": 49.0,
+      "bo_sot": 21.0,
+      "canh_bao_sai": 7.0,
+      "recall": 0.7
+    },
+    "home": {
+      "giao_dich": 52345.0,
+      "gian_lan": 67.0,
+      "bat_duoc": 49.0,
+      "bo_sot": 18.0,
+      "canh_bao_sai": 2.0,
+      "recall": 0.7313
+    },
+    "grocery_net": {
+      "giao_dich": 19426.0,
+      "gian_lan": 41.0,
+      "bat_duoc": 32.0,
+      "bo_sot": 9.0,
+      "canh_bao_sai": 7.0,
+      "recall": 0.7805
+    },
+    "kids_pets": {
+      "giao_dich": 48692.0,
+      "gian_lan": 65.0,
+      "bat_duoc": 51.0,
+      "bo_sot": 14.0,
+      "canh_bao_sai": 3.0,
+      "recall": 0.7846
+    },
+    "misc_pos": {
+      "giao_dich": 34574.0,
+      "gian_lan": 72.0,
+      "bat_duoc": 60.0,
+      "bo_sot": 12.0,
+      "canh_bao_sai": 6.0,
+      "recall": 0.8333
+    },
+    "health_fitness": {
+      "giao_dich": 36674.0,
+      "gian_lan": 52.0,
+      "bat_duoc": 44.0,
+      "bo_sot": 8.0,
+      "canh_bao_sai": 4.0,
+      "recall": 0.8462
+    },
+    "misc_net": {
+      "giao_dich": 27367.0,
+      "gian_lan": 267.0,
+      "bat_duoc": 245.0,
+      "bo_sot": 22.0,
+      "canh_bao_sai": 23.0,
+      "recall": 0.9176
+    },
+    "entertainment": {
+      "giao_dich": 40104.0,
+      "gian_lan": 59.0,
+      "bat_duoc": 55.0,
+      "bo_sot": 4.0,
+      "canh_bao_sai": 0.0,
+      "recall": 0.9322
+    },
+    "gas_transport": {
+      "giao_dich": 56370.0,
+      "gian_lan": 154.0,
+      "bat_duoc": 147.0,
+      "bo_sot": 7.0,
+      "canh_bao_sai": 5.0,
+      "recall": 0.9545
+    },
+    "shopping_pos": {
+      "giao_dich": 49791.0,
+      "gian_lan": 213.0,
+      "bat_duoc": 205.0,
+      "bo_sot": 8.0,
+      "canh_bao_sai": 9.0,
+      "recall": 0.9624
+    },
+    "shopping_net": {
+      "giao_dich": 41779.0,
+      "gian_lan": 506.0,
+      "bat_duoc": 498.0,
+      "bo_sot": 8.0,
+      "canh_bao_sai": 12.0,
+      "recall": 0.9842
+    },
+    "grocery_pos": {
+      "giao_dich": 52553.0,
+      "gian_lan": 485.0,
+      "bat_duoc": 484.0,
+      "bo_sot": 1.0,
+      "canh_bao_sai": 8.0,
+      "recall": 0.9979
+    }
+  },
+  "by_time": {
+    "22h–3h": {
+      "giao_dich": 130139.0,
+      "gian_lan": 1807.0,
+      "bat_duoc": 1705.0,
+      "bo_sot": 102.0,
+      "canh_bao_sai": 63.0,
+      "recall": 0.9436
+    },
+    "4h–21h": {
+      "giao_dich": 425580.0,
+      "gian_lan": 338.0,
+      "bat_duoc": 264.0,
+      "bo_sot": 74.0,
+      "canh_bao_sai": 26.0,
+      "recall": 0.7811
+    }
+  },
+  "by_month": {
+    "06/2020": {
+      "giao_dich": 30058.0,
+      "gian_lan": 133.0,
+      "bat_duoc": 126.0,
+      "bo_sot": 7.0,
+      "canh_bao_sai": 4.0,
+      "recall": 0.9474,
+      "precision": 0.9692,
+      "pr_auc": 0.9826
+    },
+    "07/2020": {
+      "giao_dich": 85848.0,
+      "gian_lan": 321.0,
+      "bat_duoc": 289.0,
+      "bo_sot": 32.0,
+      "canh_bao_sai": 15.0,
+      "recall": 0.9003,
+      "precision": 0.9507,
+      "pr_auc": 0.96
+    },
+    "08/2020": {
+      "giao_dich": 88759.0,
+      "gian_lan": 415.0,
+      "bat_duoc": 388.0,
+      "bo_sot": 27.0,
+      "canh_bao_sai": 15.0,
+      "recall": 0.9349,
+      "precision": 0.9628,
+      "pr_auc": 0.9807
+    },
+    "09/2020": {
+      "giao_dich": 69533.0,
+      "gian_lan": 340.0,
+      "bat_duoc": 308.0,
+      "bo_sot": 32.0,
+      "canh_bao_sai": 15.0,
+      "recall": 0.9059,
+      "precision": 0.9536,
+      "pr_auc": 0.9748
+    },
+    "10/2020": {
+      "giao_dich": 69348.0,
+      "gian_lan": 384.0,
+      "bat_duoc": 356.0,
+      "bo_sot": 28.0,
+      "canh_bao_sai": 15.0,
+      "recall": 0.9271,
+      "precision": 0.9596,
+      "pr_auc": 0.9812
+    },
+    "11/2020": {
+      "giao_dich": 72635.0,
+      "gian_lan": 294.0,
+      "bat_duoc": 279.0,
+      "bo_sot": 15.0,
+      "canh_bao_sai": 15.0,
+      "recall": 0.949,
+      "precision": 0.949,
+      "pr_auc": 0.9807
+    },
+    "12/2020": {
+      "giao_dich": 139538.0,
+      "gian_lan": 258.0,
+      "bat_duoc": 223.0,
+      "bo_sot": 35.0,
+      "canh_bao_sai": 10.0,
+      "recall": 0.8643,
+      "precision": 0.9571,
+      "pr_auc": 0.9639
+    }
+  },
+  "profile_missed_fraud": {
+    "so_giao_dich": 176,
+    "so_tien_trung_vi": 52.28,
+    "ty_le_ban_dem_pct": 58.0,
+    "giao_dich_1h_truoc_trung_binh": 0.29,
+    "tong_tien_24h_truoc_trung_vi": 372.25,
+    "so_tien_chia_trung_binh_30_ngay_trung_vi": 1.0,
+    "nhom_hang_nhieu_nhat": {
+      "food_dining": 25,
+      "misc_net": 22,
+      "personal_care": 21
+    }
+  },
+  "profile_caught_fraud": {
+    "so_giao_dich": 1969,
+    "so_tien_trung_vi": 552.04,
+    "ty_le_ban_dem_pct": 86.6,
+    "giao_dich_1h_truoc_trung_binh": 0.71,
+    "tong_tien_24h_truoc_trung_vi": 1903.76,
+    "so_tien_chia_trung_binh_30_ngay_trung_vi": 4.79,
+    "nhom_hang_nhieu_nhat": {
+      "shopping_net": 498,
+      "grocery_pos": 484,
+      "misc_net": 245
+    }
+  },
+  "profile_false_alarm": {
+    "so_giao_dich": 89,
+    "so_tien_trung_vi": 554.58,
+    "ty_le_ban_dem_pct": 70.8,
+    "giao_dich_1h_truoc_trung_binh": 0.21,
+    "tong_tien_24h_truoc_trung_vi": 738.19,
+    "so_tien_chia_trung_binh_30_ngay_trung_vi": 5.47,
+    "nhom_hang_nhieu_nhat": {
+      "misc_net": 23,
+      "shopping_net": 12,
+      "shopping_pos": 9
+    }
+  }
+}

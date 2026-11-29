@@ -1,0 +1,75 @@
+# Real-time Fraud Detection - moi truong phat trien
+#   kafka : Kafka 1 node (KRaft, khong can ZooKeeper)
+#   app   : Python 3.11 + Java 17 + PySpark 3.5 + thu vien ML + JupyterLab + Streamlit
+name: fraud
+
+services:
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: fraud-kafka
+    ports:
+      - "127.0.0.1:29092:29092"   # truy cap tu may Windows: localhost:29092
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,PLAINTEXT_HOST://:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_HEAP_OPTS: -Xmx768m -Xms512m
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 > /dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 20s
+
+  app:
+    build: .
+    image: fraud-app:latest
+    container_name: fraud-app
+    depends_on:
+      kafka:
+        condition: service_healthy
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      SPARK_DRIVER_MEMORY: 4g
+      PYTHONPATH: /workspace/src   # de cac tien trinh Python cua Spark import duoc module trong src/
+    volumes:
+      - ./:/workspace
+      # Token Kaggle cua tung nguoi (chi doc), khong nam trong thu muc du an hay image
+      - ${USERPROFILE:-${HOME}}/.kaggle:/root/.kaggle:ro
+      # Du lieu Parquet + checkpoint Spark nam trong volume cua Docker (ext4).
+      # Khong de Spark doc/ghi song song truc tiep tren thu muc Windows (mount 9p) vi se loi "Cannot allocate memory".
+      - fraud-data:/data
+    ports:
+      - "127.0.0.1:8888:8888"   # JupyterLab
+      - "127.0.0.1:4040:4040"   # Spark UI
+    command: >
+      jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root
+      --ServerApp.token='' --ServerApp.password='' --notebook-dir=/workspace
+
+  # Dashboard giam sat: chi doc ket qua cham diem trong volume du lieu
+  dashboard:
+    build: .
+    image: fraud-app:latest
+    container_name: fraud-dashboard
+    environment:
+      PYTHONPATH: /workspace/src
+    volumes:
+      - ./:/workspace
+      - fraud-data:/data:ro
+    ports:
+      - "127.0.0.1:8501:8501"
+    command: >
+      streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+      --server.headless true --server.fileWatcherType poll --browser.gatherUsageStats false
+
+volumes:
+  fraud-data:

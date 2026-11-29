@@ -1,0 +1,13 @@
+# Lan chay that bai: scale_test.py batch --copies 10 --cores 12 --partitions 48 (22/11/2026, bat dau 08:57:25 UTC)
+# Trich cac dong loi tu log (so dong o dau moi dong). Lan chay dau tien trong chuoi P1 (15:49 gio VN, cung cau hinh)
+# cung dung giua chung, nhung log cua lan do khong duoc giu lai.
+
+4:26/11/22 09:05:10 ERROR Executor: Exception in task 11.0 in stage 6.0 (TID 145)
+5:org.apache.spark.memory.SparkOutOfMemoryError: [UNABLE_TO_ACQUIRE_MEMORY] Unable to acquire 16384 bytes of memory, got 0.
+46:26/11/22 09:05:10 ERROR Executor: Exception in task 0.0 in stage 6.0 (TID 134)
+47:org.apache.spark.memory.SparkOutOfMemoryError: [UNABLE_TO_ACQUIRE_MEMORY] Unable to acquire 16384 bytes of memory, got 0.
+107:    raise Py4JJavaError(
+108:py4j.protocol.Py4JJavaError: An error occurred while calling o484.save.
+109:: org.apache.spark.SparkException: Job aborted due to stage failure: Task 0 in stage 6.0 failed 1 times, most recent failure: Lost task 0.0 in stage 6.0 (TID 134) (1412ff5864e6 executor driver): org.apache.spark.memory.SparkOutOfMemoryError: [UNABLE_TO_ACQUIRE_MEMORY] Unable to acquire 16384 bytes of memory, got 0.
+214:Caused by: org.apache.spark.memory.SparkOutOfMemoryError: [UNABLE_TO_ACQUIRE_MEMORY] Unable to acquire 16384 bytes of memory, got 0.
+269:EXIT=1

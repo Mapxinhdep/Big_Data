@@ -1,0 +1,10 @@
+{
+  "tag": "baseline",
+  "label": "drain",
+  "rows": 555719,
+  "batches": 6,
+  "seconds": 34.9,
+  "capacity_per_s": 15902,
+  "capacity_per_s_steady": 22113,
+  "batch_ms_mean": 4121.8
+}

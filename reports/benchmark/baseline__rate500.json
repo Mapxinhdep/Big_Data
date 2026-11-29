@@ -1,0 +1,46 @@
+{
+  "tag": "baseline",
+  "label": "rate500",
+  "target_rate": 500,
+  "rows": 35000,
+  "duplicates": 0,
+  "send_seconds": 70.0,
+  "input_rate": 500,
+  "output_rate": 478,
+  "latency_ms": {
+    "mean": 2823.4418333333333,
+    "p50": 2803.0,
+    "p95": 4394.0,
+    "p99": 4904.009999999998,
+    "max": 5734.0
+  },
+  "latency_p50_first_third": 2947.0,
+  "latency_p50_last_third": 2848.0,
+  "alert_latency_ms": {
+    "n": 114,
+    "p50": 3744.5,
+    "p95": 5368.049999999999,
+    "max": 5890.0
+  },
+  "alerts": 131,
+  "alerts_topic_messages": 131,
+  "batches": 24,
+  "batch_ms_mean": 2637.5833333333335,
+  "batch_ms_p95": 3152.5999999999995,
+  "batch_rows_mean": 1312.5,
+  "phase_ms_mean": {
+    "latestOffset": 5.416666666666667,
+    "queryPlanning": 40.916666666666664,
+    "walCommit": 32.0,
+    "addBatch": 2525.25,
+    "commitOffsets": 31.666666666666668
+  },
+  "sink_ms_mean": {
+    "compute_and_parquet": 2334.125,
+    "kafka_alerts": 107.16666666666667
+  },
+  "state_ms_mean": {
+    "allUpdatesTimeMs": 20681.291666666668,
+    "commitTimeMs": 958.7083333333334
+  }
+}

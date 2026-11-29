@@ -1,0 +1,22 @@
+{
+  "group": "imbalance",
+  "model": "Trọng số lớp",
+  "feature_set": "full",
+  "pr_auc": 0.9624715680903463,
+  "roc_auc": 0.9990426128839421,
+  "precision": 0.9664031620553359,
+  "recall": 0.9118881118881119,
+  "f1": 0.9383545214679779,
+  "recall_at_p90": 0.9426573426573427,
+  "accuracy": 0.9995375360568921,
+  "threshold": 0.8082277629509472,
+  "tp": 1956,
+  "fp": 68,
+  "fn": 189,
+  "tn": 553506,
+  "val_pr_auc": 0.9852130228869005,
+  "train_seconds": 49.70865321159363,
+  "train_rows": 1070966,
+  "train_pos": 6250,
+  "best_iteration": 694
+}

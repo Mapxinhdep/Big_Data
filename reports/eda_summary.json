@@ -1,0 +1,470 @@
+{
+  "columns": [
+    [
+      "cc_num",
+      "bigint"
+    ],
+    [
+      "merchant",
+      "string"
+    ],
+    [
+      "category",
+      "string"
+    ],
+    [
+      "amt",
+      "double"
+    ],
+    [
+      "first",
+      "string"
+    ],
+    [
+      "last",
+      "string"
+    ],
+    [
+      "gender",
+      "string"
+    ],
+    [
+      "street",
+      "string"
+    ],
+    [
+      "city",
+      "string"
+    ],
+    [
+      "state",
+      "string"
+    ],
+    [
+      "zip",
+      "int"
+    ],
+    [
+      "lat",
+      "double"
+    ],
+    [
+      "long",
+      "double"
+    ],
+    [
+      "city_pop",
+      "int"
+    ],
+    [
+      "job",
+      "string"
+    ],
+    [
+      "dob",
+      "date"
+    ],
+    [
+      "trans_num",
+      "string"
+    ],
+    [
+      "unix_time",
+      "bigint"
+    ],
+    [
+      "merch_lat",
+      "double"
+    ],
+    [
+      "merch_long",
+      "double"
+    ],
+    [
+      "is_fraud",
+      "int"
+    ]
+  ],
+  "splits": {
+    "train": {
+      "rows": 1296675,
+      "fraud": 7506,
+      "fraud_rate_pct": 0.5789,
+      "from": "2019-01-01 00:00:18",
+      "to": "2020-06-21 12:13:37"
+    },
+    "test": {
+      "rows": 555719,
+      "fraud": 2145,
+      "fraud_rate_pct": 0.386,
+      "from": "2020-06-21 12:14:25",
+      "to": "2020-12-31 23:59:34"
+    }
+  },
+  "total": {
+    "rows": 1852394,
+    "fraud": 9651,
+    "fraud_rate_pct": 0.521,
+    "imbalance_ratio": 190.9
+  },
+  "nulls": {},
+  "duplicate_trans_num": 0,
+  "unparsed_timestamps": 0,
+  "distinct": {
+    "cards": 999,
+    "merchants": 693,
+    "categories": 14,
+    "states": 51,
+    "jobs": 497,
+    "cards_with_fraud": 976
+  },
+  "by_class": {
+    "0": {
+      "mean": 67.65,
+      "median": 47.25,
+      "p95": 189.53,
+      "max": 28948.9,
+      "dist_mean_km": 76.11,
+      "dist_median_km": 78.22,
+      "age_mean": 45.75
+    },
+    "1": {
+      "mean": 530.66,
+      "median": 389.57,
+      "p95": 1084.02,
+      "max": 1376.04,
+      "dist_mean_km": 76.26,
+      "dist_median_km": 78.1,
+      "age_mean": 48.32
+    }
+  },
+  "tx_per_card": {
+    "min": 6,
+    "median": 1471,
+    "mean": 1854.2,
+    "max": 4392
+  },
+  "by_hour": {
+    "0.0": {
+      "n": 60655,
+      "fraud": 823,
+      "rate_pct": 1.357
+    },
+    "1.0": {
+      "n": 61330,
+      "fraud": 827,
+      "rate_pct": 1.348
+    },
+    "2.0": {
+      "n": 60796,
+      "fraud": 793,
+      "rate_pct": 1.304
+    },
+    "3.0": {
+      "n": 60968,
+      "fraud": 803,
+      "rate_pct": 1.317
+    },
+    "4.0": {
+      "n": 59938,
+      "fraud": 61,
+      "rate_pct": 0.102
+    },
+    "5.0": {
+      "n": 60088,
+      "fraud": 80,
+      "rate_pct": 0.133
+    },
+    "6.0": {
+      "n": 60406,
+      "fraud": 54,
+      "rate_pct": 0.089
+    },
+    "7.0": {
+      "n": 60301,
+      "fraud": 72,
+      "rate_pct": 0.119
+    },
+    "8.0": {
+      "n": 60498,
+      "fraud": 59,
+      "rate_pct": 0.098
+    },
+    "9.0": {
+      "n": 60231,
+      "fraud": 61,
+      "rate_pct": 0.101
+    },
+    "10.0": {
+      "n": 60320,
+      "fraud": 52,
+      "rate_pct": 0.086
+    },
+    "11.0": {
+      "n": 60170,
+      "fraud": 59,
+      "rate_pct": 0.098
+    },
+    "12.0": {
+      "n": 93294,
+      "fraud": 84,
+      "rate_pct": 0.09
+    },
+    "13.0": {
+      "n": 93492,
+      "fraud": 94,
+      "rate_pct": 0.101
+    },
+    "14.0": {
+      "n": 93089,
+      "fraud": 100,
+      "rate_pct": 0.107
+    },
+    "15.0": {
+      "n": 93439,
+      "fraud": 100,
+      "rate_pct": 0.107
+    },
+    "16.0": {
+      "n": 94289,
+      "fraud": 97,
+      "rate_pct": 0.103
+    },
+    "17.0": {
+      "n": 93514,
+      "fraud": 94,
+      "rate_pct": 0.101
+    },
+    "18.0": {
+      "n": 94052,
+      "fraud": 111,
+      "rate_pct": 0.118
+    },
+    "19.0": {
+      "n": 93433,
+      "fraud": 105,
+      "rate_pct": 0.112
+    },
+    "20.0": {
+      "n": 93081,
+      "fraud": 98,
+      "rate_pct": 0.105
+    },
+    "21.0": {
+      "n": 93738,
+      "fraud": 101,
+      "rate_pct": 0.108
+    },
+    "22.0": {
+      "n": 95370,
+      "fraud": 2481,
+      "rate_pct": 2.601
+    },
+    "23.0": {
+      "n": 95902,
+      "fraud": 2442,
+      "rate_pct": 2.546
+    }
+  },
+  "by_category": {
+    "entertainment": {
+      "n": 134118,
+      "fraud": 292,
+      "rate_pct": 0.218
+    },
+    "food_dining": {
+      "n": 130729,
+      "fraud": 205,
+      "rate_pct": 0.157
+    },
+    "gas_transport": {
+      "n": 188029,
+      "fraud": 772,
+      "rate_pct": 0.411
+    },
+    "grocery_net": {
+      "n": 64878,
+      "fraud": 175,
+      "rate_pct": 0.27
+    },
+    "grocery_pos": {
+      "n": 176191,
+      "fraud": 2228,
+      "rate_pct": 1.265
+    },
+    "health_fitness": {
+      "n": 122553,
+      "fraud": 185,
+      "rate_pct": 0.151
+    },
+    "home": {
+      "n": 175460,
+      "fraud": 265,
+      "rate_pct": 0.151
+    },
+    "kids_pets": {
+      "n": 161727,
+      "fraud": 304,
+      "rate_pct": 0.188
+    },
+    "misc_net": {
+      "n": 90654,
+      "fraud": 1182,
+      "rate_pct": 1.304
+    },
+    "misc_pos": {
+      "n": 114229,
+      "fraud": 322,
+      "rate_pct": 0.282
+    },
+    "personal_care": {
+      "n": 130085,
+      "fraud": 290,
+      "rate_pct": 0.223
+    },
+    "shopping_net": {
+      "n": 139322,
+      "fraud": 2219,
+      "rate_pct": 1.593
+    },
+    "shopping_pos": {
+      "n": 166463,
+      "fraud": 1056,
+      "rate_pct": 0.634
+    },
+    "travel": {
+      "n": 57956,
+      "fraud": 156,
+      "rate_pct": 0.269
+    }
+  },
+  "by_dow": {
+    "1.0": {
+      "n": 343677,
+      "fraud": 1590,
+      "rate_pct": 0.463
+    },
+    "2.0": {
+      "n": 369418,
+      "fraud": 1484,
+      "rate_pct": 0.402
+    },
+    "3.0": {
+      "n": 270340,
+      "fraud": 1266,
+      "rate_pct": 0.468
+    },
+    "4.0": {
+      "n": 183913,
+      "fraud": 1125,
+      "rate_pct": 0.612
+    },
+    "5.0": {
+      "n": 206741,
+      "fraud": 1317,
+      "rate_pct": 0.637
+    },
+    "6.0": {
+      "n": 215078,
+      "fraud": 1376,
+      "rate_pct": 0.64
+    },
+    "7.0": {
+      "n": 263227,
+      "fraud": 1493,
+      "rate_pct": 0.567
+    }
+  },
+  "by_gender": {
+    "F": {
+      "n": 1014749,
+      "fraud": 4899,
+      "rate_pct": 0.483
+    },
+    "M": {
+      "n": 837645,
+      "fraud": 4752,
+      "rate_pct": 0.567
+    }
+  },
+  "by_age": {
+    "25-34": {
+      "n": 401276,
+      "fraud": 1818,
+      "rate_pct": 0.453
+    },
+    "35-44": {
+      "n": 392873,
+      "fraud": 1549,
+      "rate_pct": 0.394
+    },
+    "45-54": {
+      "n": 372835,
+      "fraud": 1918,
+      "rate_pct": 0.514
+    },
+    "55-64": {
+      "n": 232655,
+      "fraud": 1596,
+      "rate_pct": 0.686
+    },
+    "65+": {
+      "n": 284725,
+      "fraud": 1853,
+      "rate_pct": 0.651
+    },
+    "<25": {
+      "n": 168030,
+      "fraud": 917,
+      "rate_pct": 0.546
+    }
+  },
+  "by_amt_bin": {
+    "a.<10": {
+      "n": 479859,
+      "fraud": 672,
+      "rate_pct": 0.14
+    },
+    "b.10-50": {
+      "n": 481238,
+      "fraud": 1397,
+      "rate_pct": 0.29
+    },
+    "c.50-100": {
+      "n": 556349,
+      "fraud": 63,
+      "rate_pct": 0.011
+    },
+    "d.100-250": {
+      "n": 281025,
+      "fraud": 327,
+      "rate_pct": 0.116
+    },
+    "e.250-500": {
+      "n": 32214,
+      "fraud": 2508,
+      "rate_pct": 7.785
+    },
+    "f.500-1000": {
+      "n": 16189,
+      "fraud": 3458,
+      "rate_pct": 21.36
+    },
+    "g.>=1000": {
+      "n": 5520,
+      "fraud": 1226,
+      "rate_pct": 22.21
+    }
+  },
+  "night_22h_03h": {
+    "share_of_fraud_pct": 84.6,
+    "share_of_all_tx_pct": 23.5
+  },
+  "by_month_range": {
+    "months": 24,
+    "tx_min": 47791,
+    "tx_max": 141060,
+    "rate_min_pct": 0.185,
+    "rate_max_pct": 1.037
+  }
+}

@@ -1,0 +1,27 @@
+# Dữ liệu lớn (tải bằng src/download_data.py)
+data/*
+!data/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# File nén & file tạm Office/OS
+*.zip
+*.zip.part
+~$*
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Tài liệu đề bài / bài mẫu tham khảo của môn học
+Project 2026-2027.pdf
+Homework 4.pdf
+Final exam report - *.pdf
+BaiBaoNLP_*.pdf
+
+# Bảo mật (phòng trường hợp đặt nhầm token vào dự án)
+access_token
+kaggle.json
+.kaggle/

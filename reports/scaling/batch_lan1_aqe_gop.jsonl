@@ -1,0 +1,6 @@
+{"copies": 1, "cores": 12, "partitions": 48, "rows": 1852394, "seconds": 24.8, "rows_per_s": 74699, "time": "2026-11-22T08:46:56"}
+{"copies": 2, "cores": 12, "partitions": 48, "rows": 3704788, "seconds": 37.4, "rows_per_s": 98935, "time": "2026-11-22T08:47:40"}
+{"copies": 5, "cores": 12, "partitions": 48, "rows": 9261970, "seconds": 90.9, "rows_per_s": 101837, "time": "2026-11-22T08:49:18"}
+{"copies": 1, "cores": 2, "partitions": 48, "rows": 1852394, "seconds": 29.2, "rows_per_s": 63521, "shuffle_write_mb": 407, "spill_disk_mb": 0, "time": "2026-11-22T09:05:57"}
+{"copies": 1, "cores": 4, "partitions": 48, "rows": 1852394, "seconds": 22.1, "rows_per_s": 83703, "shuffle_write_mb": 407, "spill_disk_mb": 0, "time": "2026-11-22T09:06:27"}
+{"copies": 1, "cores": 8, "partitions": 48, "rows": 1852394, "seconds": 21.0, "rows_per_s": 88108, "shuffle_write_mb": 407, "spill_disk_mb": 46, "time": "2026-11-22T09:06:58"}

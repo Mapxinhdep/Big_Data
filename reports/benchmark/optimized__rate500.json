@@ -1,0 +1,46 @@
+{
+  "tag": "optimized",
+  "label": "rate500",
+  "target_rate": 500,
+  "rows": 35000,
+  "duplicates": 0,
+  "send_seconds": 70.0,
+  "input_rate": 500,
+  "output_rate": 493,
+  "latency_ms": {
+    "mean": 695.1282666666667,
+    "p50": 689.0,
+    "p95": 966.0,
+    "p99": 1076.0,
+    "max": 1446.0
+  },
+  "latency_p50_first_third": 727.0,
+  "latency_p50_last_third": 668.0,
+  "alert_latency_ms": {
+    "n": 114,
+    "p50": 731.5,
+    "p95": 948.35,
+    "max": 1032.0
+  },
+  "alerts": 131,
+  "alerts_topic_messages": 131,
+  "batches": 113,
+  "batch_ms_mean": 537.0088495575221,
+  "batch_ms_p95": 624.8,
+  "batch_rows_mean": 266.5929203539823,
+  "phase_ms_mean": {
+    "latestOffset": 2.0442477876106193,
+    "queryPlanning": 29.20353982300885,
+    "walCommit": 21.04424778761062,
+    "addBatch": 462.1504424778761,
+    "commitOffsets": 21.07079646017699
+  },
+  "sink_ms_mean": {
+    "compute_and_alerts": 346.4867256637168,
+    "parquet": 71.57522123893806
+  },
+  "state_ms_mean": {
+    "allUpdatesTimeMs": 645.3539823008849,
+    "commitTimeMs": 111.93805309734513
+  }
+}

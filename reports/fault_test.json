@@ -1,0 +1,55 @@
+{
+  "giao_dich_gui": 120000,
+  "toc_do_gui": 2000,
+  "giet_sau_giay": 25,
+  "tat_trong_giay": 10,
+  "timeline": [
+    {
+      "t": 7.0,
+      "event": "job 1 san sang"
+    },
+    {
+      "t": 7.0,
+      "event": "producer bat dau",
+      "giao_dich": 120000,
+      "toc_do": 2000
+    },
+    {
+      "t": 35.1,
+      "event": "SIGKILL job 1",
+      "da_cham_diem_truoc_khi_giet": 37200,
+      "jvm_con_sot": 0
+    },
+    {
+      "t": 45.1,
+      "event": "job dang tat, producer van gui",
+      "da_cham_diem": 37200
+    },
+    {
+      "t": 52.1,
+      "event": "job 2 san sang (chay tiep tu checkpoint)"
+    },
+    {
+      "t": 72.6,
+      "event": "producer gui xong"
+    },
+    {
+      "t": 90.2,
+      "event": "job 2 xu ly xong",
+      "da_cham_diem": 120000
+    }
+  ],
+  "ket_qua": {
+    "ban_ghi_parquet": 120000,
+    "ban_ghi_trung": 0,
+    "ban_trung_giong_het": true,
+    "giao_dich_bi_mat": 0,
+    "dong_doi_chieu": 120000,
+    "dac_trung_lech_ngoai_cung_giay": 0,
+    "canh_bao_khac_offline": 0,
+    "canh_bao": 446,
+    "ban_tin_topic_alerts": 446,
+    "canh_bao_khac_nhau_trong_topic": 446,
+    "verify_ok": true
+  }
+}

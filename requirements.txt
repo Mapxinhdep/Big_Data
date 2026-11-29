@@ -1,0 +1,25 @@
+# Thu vien Python dung truc tiep trong image fraud-app, ghim dung phien ban cua image dung ngay 15/11/2026
+# (image da dung cho moi ket qua trong bao cao). constraints.txt ghim them cac thu vien phu thuoc.
+# Dockerfile cai bang:  pip install -r requirements.txt -c constraints.txt
+# Doi phien ban mot thu vien: sua o ca hai file (hoac tao lai constraints.txt, xem dau file do), roi docker compose build app.
+
+# Big Data
+pyspark==3.5.3
+kafka-python==2.0.2
+pyarrow==18.1.0
+kaggle==2.2.5
+
+# Xu ly du lieu va ML
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+imbalanced-learn==0.12.4
+xgboost==2.1.4
+lightgbm==4.7.0
+
+# Truc quan hoa va giao dien
+matplotlib==3.11.2
+seaborn==0.13.2
+streamlit==1.67.0
+altair==6.3.0
+jupyterlab==4.6.6

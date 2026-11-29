@@ -1,0 +1,22 @@
+{
+  "group": "imbalance",
+  "model": "Undersampling 1:10",
+  "feature_set": "full",
+  "pr_auc": 0.9702374530469979,
+  "roc_auc": 0.9992175616464329,
+  "precision": 0.9452712433989439,
+  "recall": 0.9179487179487179,
+  "f1": 0.9314096499526962,
+  "recall_at_p90": 0.9361305361305361,
+  "accuracy": 0.9994781535272322,
+  "threshold": 0.941874401079392,
+  "tp": 1969,
+  "fp": 114,
+  "fn": 176,
+  "tn": 553460,
+  "val_pr_auc": 0.9823561806305381,
+  "train_seconds": 10.460389852523804,
+  "train_rows": 68750,
+  "train_pos": 6250,
+  "best_iteration": 355
+}

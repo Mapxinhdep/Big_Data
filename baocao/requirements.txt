@@ -1,0 +1,5 @@
+# Thu vien cho baocao/build_report.py (chay bang Python tren Windows, khong chay trong container):
+#   py -m pip install -r baocao/requirements.txt
+# Ban da dung de dung bao cao (Python 3.14).
+python-docx==1.2.0
+lxml==6.1.3

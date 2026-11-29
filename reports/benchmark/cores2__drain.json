@@ -1,0 +1,10 @@
+{
+  "tag": "cores2",
+  "label": "drain",
+  "rows": 555719,
+  "batches": 6,
+  "seconds": 34.4,
+  "capacity_per_s": 16140,
+  "capacity_per_s_steady": 20847,
+  "batch_ms_mean": 4372.0
+}

@@ -1,0 +1,19 @@
+{
+  "group": "models",
+  "model": "Logistic Regression (Spark)",
+  "feature_set": "base",
+  "pr_auc": 0.23823083310840498,
+  "roc_auc": 0.9213067123059283,
+  "precision": 0.44744929317762755,
+  "recall": 0.3393939393939394,
+  "f1": 0.3860021208907741,
+  "recall_at_p90": 0.0,
+  "accuracy": 0.9958324261002414,
+  "threshold": 0.9622947361788589,
+  "tp": 728,
+  "fp": 899,
+  "fn": 1417,
+  "tn": 552675,
+  "val_pr_auc": 0.2984475443656596,
+  "train_seconds": 4.611049652099609
+}

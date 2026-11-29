@@ -1,0 +1,7 @@
+﻿model,base,full,gain
+Isolation Forest,0.0769,0.0989,0.022
+Logistic Regression (Spark),0.2382,0.3169,0.0786
+Random Forest (Spark),0.7788,0.8782,0.0994
+GBT (Spark),0.7403,0.8937,0.1533
+LightGBM,0.8674,0.9625,0.095
+XGBoost,0.8832,0.9749,0.0917

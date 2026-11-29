@@ -1,0 +1,22 @@
+{
+  "group": "imbalance",
+  "model": "Không xử lý",
+  "feature_set": "full",
+  "pr_auc": 0.9713043418091207,
+  "roc_auc": 0.9991480266359505,
+  "precision": 0.9421965317919075,
+  "recall": 0.9118881118881119,
+  "f1": 0.9267945984363896,
+  "recall_at_p90": 0.9384615384615385,
+  "accuracy": 0.999443963585913,
+  "threshold": 0.1408698866863004,
+  "tp": 1956,
+  "fp": 120,
+  "fn": 189,
+  "tn": 553454,
+  "val_pr_auc": 0.9837075463922303,
+  "train_seconds": 26.579599618911743,
+  "train_rows": 1070966,
+  "train_pos": 6250,
+  "best_iteration": 357
+}
