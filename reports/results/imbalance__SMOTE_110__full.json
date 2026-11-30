@@ -15,7 +15,7 @@
   "fn": 170,
   "tn": 553497,
   "val_pr_auc": 0.9871814625192598,
-  "train_seconds": 50.37639784812927,
+  "train_seconds": 107.84004950523376,
   "train_rows": 1171187,
   "train_pos": 106471,
   "best_iteration": 354

@@ -37,7 +37,7 @@
       "mismatch_excluding_ties": 0
     },
     "amt_std_30d": {
-      "max_rel_diff": 1.1741430914013976e-15,
+      "max_rel_diff": 1.2206751494378806e-15,
       "mismatch": 0,
       "mismatch_excluding_ties": 0
     },
@@ -62,7 +62,7 @@
       "mismatch_excluding_ties": 0
     },
     "log_secs_since_prev": {
-      "max_rel_diff": 9.970725551801804,
+      "max_rel_diff": 9.970725551801806,
       "mismatch": 18,
       "mismatch_excluding_ties": 0
     },
@@ -99,13 +99,13 @@
     "f1": 0.9369
   },
   "latency_ms": {
-    "p50": 871.0,
-    "p95": 1379.0,
-    "p99": 3064.0,
-    "max": 4914.0
+    "p50": 2035.0,
+    "p95": 5838.0,
+    "p99": 7585.0,
+    "max": 8384.0
   },
-  "wall_seconds": 186.6,
-  "throughput_per_s": 2978.0,
+  "wall_seconds": 65.7,
+  "throughput_per_s": 8458.0,
   "alerts_topic_messages": 2058,
   "alerts_topic_unique": 2058
 }

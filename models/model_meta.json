@@ -65,9 +65,9 @@
     ]
   },
   "thresholds": {
-    "lightgbm_base": 0.9718214084066703,
+    "lightgbm_base": 0.9718214084066701,
     "xgboost_base": 0.9654491543769836,
-    "lightgbm_full": 0.8082277629509472,
+    "lightgbm_full": 0.8082277629509461,
     "xgboost_full": 0.7135388851165771
   }
 }
